@@ -63,3 +63,6 @@ python -m pytest
 
 ## Important note
 This is an educational forecasting prototype, not a guaranteed purchasing system. Forecasts are estimates and should be checked against promotions, holidays, supplier delays, and business context.
+
+## Live Demo
+https://demandcast-kjegil8flcercjxndrulck.streamlit.app/
